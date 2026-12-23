@@ -1,0 +1,40 @@
+{
+  "name": "apple-design",
+  "version": "1.3.3",
+  "description": "Reviews and improves iOS, macOS, and cross-platform UI/UX against Apple's Human Interface Guidelines.",
+  "keywords": [
+    "apple-hig",
+    "design-review",
+    "ios",
+    "swiftui",
+    "accessibility",
+    "liquid-glass"
+  ],
+  "author": "dickwu",
+  "homepage": "https://github.com/dickwu/apple-design-skill",
+  "license": "MIT",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Apple Design",
+    "shortDescription": "Apple HIG 设计审查",
+    "longDescription": "基于苹果《人机界面指南》（HIG）审查和改进 iOS、macOS 及跨平台 UI/UX 设计，内置 123 篇 HIG 参考文档，覆盖排版、色彩、布局、导航、无障碍、深色模式与 Liquid Glass 等，支持截图、设计稿与 SwiftUI/UIKit/Flutter 等代码审查。",
+    "developerName": "dickwu",
+    "websiteURL": "https://github.com/dickwu/apple-design-skill",
+    "iconUrl": "https://raw.githubusercontent.com/dickwu/apple-design-skill/main/plugin/assets/icon.svg",
+    "category": "DEVELOPER",
+    "brandColor": {
+      "light": "#1783FF",
+      "dark": "#1783FF"
+    },
+    "tryPrompts": [
+      "按苹果 HIG 审查这个界面的设计",
+      "帮我检查这段 SwiftUI 代码的设计和无障碍问题"
+    ],
+    "skillOverrides": {
+      "apple-design": {
+        "displayName": "Apple Design",
+        "description": "基于 Apple Human Interface Guidelines 审查、改进和构建界面设计"
+      }
+    }
+  }
+}
